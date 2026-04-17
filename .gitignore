@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Wikipedia dump (large binary)
+*.bz2
+*.xml.bz2
+
+# Output files
+output.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
